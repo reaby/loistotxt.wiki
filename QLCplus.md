@@ -15,9 +15,9 @@
 
 ![2](https://github.com/reaby/loistotxt/raw/master/resources/qlcplus/2.jpg)
 
-You can switch the scenes with clicking once `play` button.
-To sync the sceneslist, click `sync` to stop all functions, click `clear`
-
+You can switch the scenes with clicking `play` button.
+Sync the sceneslist and statuses: click `sync`. 
+Stop all functions: click `clear`.
 
 ![3](https://github.com/reaby/loistotxt/raw/master/resources/qlcplus/3.jpg)
 ## 3. Assigning quick scenes per song
