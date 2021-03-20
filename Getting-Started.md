@@ -28,4 +28,4 @@
 
 ![14](https://github.com/reaby/loistotxt/raw/master/resources/tutorial/14.jpg)
 
-![15](https://github.com/reaby/loistotxt/raw/master/resources/tutorial/15.jpg)
+![15](https://github.com/reaby/loistotxt/raw/master/resources/tutorial/15.JPG)
