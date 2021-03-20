@@ -15,7 +15,7 @@ Setup the port and credentials.
 
 ## 3. Edit loistoTXT config-file.
 
-set Enabled to `true` and fill in your port and credentials. You can set at this point the scenes to `"*"`
+set Enabled to `true` and fill in your ip, port and credentials. You can set at this point the scenes to `"*"`
 
 ## 4. Start services 
 
