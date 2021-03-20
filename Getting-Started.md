@@ -78,7 +78,7 @@ Next select `add` --> `Browser`
 ## 3. Create source
 For the first source you select `Create`. 
 
-You don't have to create no more than 1 `browser Ssurce` for the text layer. For other `Scenes` you can just do add existing.
+You don't have to create no more than 1 `browser Source` for the text layer. For other `Scenes` you can just do add existing.
 ![11](https://github.com/reaby/loistotxt/raw/master/resources/tutorial/11.jpg)
 
 ## 4. Check your nodejs console window
